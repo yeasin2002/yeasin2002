@@ -13,7 +13,7 @@ export const CONTACT_DATA = {
   cvPath: '/assets/cv.pdf',
   cvFilename: 'Md_Kawsar_Islam_Yeasin_CV.pdf',
   location: 'Dhaka, Bangladesh (UTC+6)',
-  email: 'mdkawsarislam2002@gmail.com',
+  email: 'yeasin2002.pro@gmail.com',
   whatsappNumber: '+966 57 357 6731',
   whatsappUrl: 'https://wa.me/966573576731',
 };

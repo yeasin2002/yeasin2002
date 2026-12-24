@@ -8,7 +8,7 @@ import {
   SheetTitle,
   SheetTrigger,
 } from '@/components/ui/sheet';
-import { NAV_LINKS } from '@/data';
+import { CONTACT_DATA, NAV_LINKS } from '@/data';
 import Image from 'next/image';
 import Link from 'next/link';
 import { useEffect, useState } from 'react';
@@ -74,7 +74,7 @@ export function Header() {
           ))}
         </nav>
 
-        <a className="header-cta" href="mailto:mdkawsarislam2002@gmail.com">
+        <a className="header-cta" href={`mailto:${CONTACT_DATA.email}`}>
           Get in touch <b>↗</b>
         </a>
 

@@ -6,20 +6,20 @@ export interface AboutMiniStat {
 export const ABOUT_DATA = {
   kicker: '05 — About me',
   headline: 'Curious builder, careful shipper.',
-  lead: 'Front-end-focused full-stack developer with almost 2 years of industry experience building web and mobile apps with TypeScript, React, Next.js, React Native, and Expo.',
+  lead: 'Software developer with almost 3 years of industry experience, including freelancing and contract-based projects—building web and mobile apps with TypeScript, React, Next.js, Node/Express, PostgreSQL, MongoDB, and React Native/Expo.',
   bigStat: {
     value: '622+',
     label: 'GitHub stars across open-source work',
   },
   statement:
-    'I contribute actively to open source, leverage AI-driven development workflows, and partner closely with founders and engineering teams to deliver software that feels considered — not templated.',
+    'I contribute actively to open source (including shadcn/ui), specialize in AI-driven workflows and agent-based development, and collaborate with international clients and teams to ship reliable software.',
   specialization:
-    'Full-Stack Web & Mobile App Development with end-to-end type safety, modern CI/CD, and fast DX.',
+    'Web Applications, API Integration, Technical Troubleshooting & Full-Stack Web/Mobile Development.',
   focusAreas:
-    'TypeScript, Next.js App Router, React Native Expo, Node backend APIs, and structured LLM tool integration.',
+    'TypeScript, Next.js App Router, React Native Expo, Node/Express, PostgreSQL, MongoDB, and agent-based AI workflows.',
   miniStats: [
     {
-      value: '2+',
+      value: '~3',
       label: 'Years Exp',
     },
     {

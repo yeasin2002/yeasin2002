@@ -4,7 +4,7 @@ const ROLE = 'Software Developer';
 export const aboutFallback = {
   name: 'Md Kawsar Islam Yeasin',
   description:
-    "I'm a front-end-focused full-stack software developer with almost 2 years of industry experience. I build web and mobile apps with TypeScript, React, Next.js, React Native, and Expo; contribute to open source with 622+ GitHub stars overall; and enjoy AI-driven workflows, agent-based development, client collaboration, and maintainable freelance and contract work.",
+    "I'm a software developer with almost 3 years of industry experience, including freelancing and contract-based projects. I build web and mobile apps with TypeScript, React, Next.js, Node/Express, PostgreSQL, MongoDB, and React Native/Expo; contribute to open source (including shadcn/ui) with 622+ GitHub stars overall; and specialize in AI-driven workflows and agent-based development.",
   image: '/assets/yeasin-normal.png',
   skills: [],
 };
@@ -31,7 +31,7 @@ export const siteConfig = {
     twitter: '@yeasin2002_dev',
     github: 'yeasin2002',
     linkedin: 'yeasin2002',
-    email: 'mdkawsarislam2002@gmail.com',
+    email: 'yeasin2002.pro@gmail.com',
   },
   keywords: [
     'portfolio',

@@ -5,7 +5,7 @@ export interface HeroMetric {
 
 export const HERO_METRICS: HeroMetric[] = [
   {
-    value: '2+',
+    value: '~3',
     label: 'Years shipping products',
   },
   {
@@ -25,7 +25,7 @@ export const HERO_METRICS: HeroMetric[] = [
 export const HERO_DATA = {
   eyebrow: 'Software Developer • Bangladesh',
   name: 'Md Kawsar Islam Yeasin',
-  bio: 'Front-end-focused full-stack software developer with almost 2 years of experience, building scalable, responsive, and high-performance applications with clean code, problem-solving, and AI-driven workflows.',
+  bio: 'Software developer with almost 3 years of industry experience across web applications, API integration, and freelance/contract projects—specializing in TypeScript, Next.js, AI-driven workflows, and agent-based development.',
   cvPath: '/assets/cv.pdf',
   cvFilename: 'Md_Kawsar_Islam_Yeasin_CV.pdf',
 };

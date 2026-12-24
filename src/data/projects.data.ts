@@ -17,37 +17,51 @@ export interface Project {
 
 export const PROJECTS: Project[] = [
   {
+    title: 'Glowmi.net',
+    tag: '01. IN DEVELOPMENT',
+    role: '2025–2026 • Full-stack developer',
+    subtitle: 'AI-powered skincare e-commerce (English LTR & Arabic RTL)',
+    description:
+      'Full-featured multi-regional e-commerce platform with English LTR and Arabic RTL i18n support, seamless user-admin workflows, and AI-driven development using structured agent skills, rules, and sub-agent configs.',
+    image: glowmi,
+    link: 'https://glowmi-net.vercel.app/en',
+    stack: [
+      'Next.js',
+      'TypeScript',
+      'Redux',
+      'Tailwind CSS',
+      'shadcn/ui',
+      'i18n',
+    ],
+  },
+  {
     title: 'Port a Vacation',
-    tag: '01. PRODUCTION',
+    tag: '02. PRODUCTION',
     role: '2024 • Full-stack developer',
     subtitle: 'Vacation rental & property management for USA client',
     description:
-      'Dynamic property search, real-time filtering, responsive booking layout, and performant server architecture built for an international travel platform.',
+      'Dynamic user search, real-time filters, and detailed property pages built with modular components, clean scalable architecture, and collaborative backend API integration.',
     image: portavacation,
     link: 'https://www.portavacation.co/',
-    stack: ['Next.js', 'TypeScript', 'Tailwind', 'Node.js', 'MongoDB'],
+    stack: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Node.js', 'MongoDB'],
   },
   {
     title: 'Wiiz AI',
-    tag: '02. PRODUCTION',
+    tag: '03. PRODUCTION',
     role: '2025 • Front-end developer',
     subtitle: 'AI-based job marketplace for German client',
     description:
-      'AI job bidding ecosystem featuring strict Biome.js quality gates, 50+ bugs resolved, performant dashboard flows, and continuous production support.',
+      'Mobile-first responsive AI job marketplace with strict Biome.js linting, 50+ production bugs resolved, modular TypeScript architecture, and Docker containerization for CI/CD-enabled hosting.',
     image: wiiz,
     link: 'https://wiiz.ai/',
-    stack: ['Next.js', 'TypeScript', 'Redux', 'Express', 'shadcn/ui'],
-  },
-  {
-    title: 'Glowmi.net',
-    tag: '03. PRODUCTION',
-    role: '2025 • Full-stack developer',
-    subtitle: 'AI-powered skincare e-commerce (LTR & Arabic RTL)',
-    description:
-      'Multi-regional e-commerce storefront with dual English LTR and Arabic RTL support, AI-driven skincare recommendations, and scalable inventory admin.',
-    image: glowmi,
-    link: 'https://glowmi-net.vercel.app/en',
-    stack: ['Next.js', 'TypeScript', 'Redux', 'Tailwind CSS', 'shadcn/ui'],
+    stack: [
+      'Next.js',
+      'TypeScript',
+      'Biome.js',
+      'Docker',
+      'Redux',
+      'shadcn/ui',
+    ],
   },
   {
     title: 'Gift Guru & Mobile App',

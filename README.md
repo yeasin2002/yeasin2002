@@ -9,21 +9,22 @@ Wanna collaborate? Let's build something amazing together! 🖤
 
 ### Enthusiast For
 
-<img src="./public/icons/typescript.svg" width="48" height="48" alt="TypeScript" />
-<img src="./public/icons/tailwindcss-dark.svg" width="48" height="48" alt="Tailwind CSS" />
-<img src="./public/icons/react-dark.svg" width="48" height="48" alt="React" />
-<img src="./public/icons/nextjs-dark.svg" width="48" height="48" alt="Next.js" />
-<img src="./public/icons/nuxtjs-dark.svg" width="48" height="48" alt="Nuxt" />
-<img src="./public/icons/redux.svg" width="48" height="48" alt="Redux" />
-<img src="./public/icons/reactquery-dark.svg" width="48" height="48" alt="React Query" />
-<br />
-<img src="./public/icons/turborepo-dark.svg" width="48" height="48" alt="Turborepo" />
-<img src="./public/icons/bun-dark.svg" width="48" height="48" alt="Bun" />
-<img src="./public/icons/golang.svg" width="48" height="48" alt="Go" />
-<img src="./public/icons/mongodb.svg" width="48" height="48" alt="MongoDB" />
-<img src="./public/icons/postgresql-dark.svg" width="48" height="48" alt="PostgreSQL" />
-<img src="./public/icons/githubactions-dark.svg" width="48" height="48" alt="GitHub Actions" />
-<img src="./public/icons/linux-dark.svg" width="48" height="48" alt="Linux" />
+<p>
+  <img src="./public/icons/typescript.svg" width="48" height="48" alt="TypeScript" />
+  <img src="./public/icons/tailwindcss-dark.svg" width="48" height="48" alt="Tailwind CSS" />
+  <img src="./public/icons/react-dark.svg" width="48" height="48" alt="React" />
+  <img src="./public/icons/nextjs-dark.svg" width="48" height="48" alt="Next.js" />
+  <img src="./public/icons/nuxtjs-dark.svg" width="48" height="48" alt="Nuxt" />
+  <img src="./public/icons/redux.svg" width="48" height="48" alt="Redux" />
+  <img src="./public/icons/reactquery-dark.svg" width="48" height="48" alt="React Query" />
+  <img src="./public/icons/turborepo-dark.svg" width="48" height="48" alt="Turborepo" />
+  <img src="./public/icons/bun-dark.svg" width="48" height="48" alt="Bun" />
+  <img src="./public/icons/golang.svg" width="48" height="48" alt="Go" />
+  <img src="./public/icons/mongodb.svg" width="48" height="48" alt="MongoDB" />
+  <img src="./public/icons/postgresql-dark.svg" width="48" height="48" alt="PostgreSQL" />
+  <img src="./public/icons/githubactions-dark.svg" width="48" height="48" alt="GitHub Actions" />
+  <img src="./public/icons/linux-dark.svg" width="48" height="48" alt="Linux" />
+</p>
 
 ### Open Source Contribution
 

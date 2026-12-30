@@ -17,6 +17,8 @@ Wanna collaborate? Let's build something amazing together! 🖤
   <img src="./public/icons/nuxtjs-dark.svg" width="48" height="48" alt="Nuxt" />
   <img src="./public/icons/redux.svg" width="48" height="48" alt="Redux" />
   <img src="./public/icons/reactquery-dark.svg" width="48" height="48" alt="React Query" />
+</p>
+<p>
   <img src="./public/icons/turborepo-dark.svg" width="48" height="48" alt="Turborepo" />
   <img src="./public/icons/bun-dark.svg" width="48" height="48" alt="Bun" />
   <img src="./public/icons/golang.svg" width="48" height="48" alt="Go" />

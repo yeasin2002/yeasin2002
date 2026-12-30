@@ -81,4 +81,10 @@ export const CAPABILITIES: Capability[] = [
     description:
       'Turborepo build orchestration, Docker containers, GitHub CI/CD automation, Vercel edge, and Sentry monitoring.',
   },
+  {
+    id: '09',
+    title: 'Client & Team Collaboration',
+    description:
+      'Requirement gathering, client management, and documentation in fluent English, using ClickUp, Notion, and Google Workspace.',
+  },
 ];

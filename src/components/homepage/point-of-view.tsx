@@ -25,7 +25,7 @@ export function PointOfView() {
         {/* Right: Circular Seal Badge */}
         <div
           className="md:col-span-3 flex justify-start md:justify-end"
-          aria-label="Yeasin Software Dev Est. 2024"
+          aria-label="Yeasin Software Dev Est. 2023"
         >
           <div className="seal-stamp">
             <div>
@@ -35,7 +35,7 @@ export function PointOfView() {
               <br />
               DEV
               <br />
-              <span>EST. 2024</span>
+              <span>EST. 2023</span>
             </div>
           </div>
         </div>

@@ -20,17 +20,16 @@ export interface PageMeta {
 // Base site configuration
 export const siteConfig = {
   name: NAME,
-  title:
-    'Md Kawsar Islam Yeasin | Front-End Focused Full-Stack Software Developer',
+  title: `${NAME} | ${ROLE}`,
   description:
-    'Portfolio of Md Kawsar Islam Yeasin, a front-end-focused full-stack software developer with freelance, contract, and client work across web, mobile, and AI-driven workflows.',
-  url: process.env.NEXT_PUBLIC_URL || 'https://yeasin2002.netlify.app',
+    'Portfolio of Md Kawsar Islam Yeasin, a software developer with almost 3 years of industry experience across web applications, API integration, and AI-driven, agent-based development.',
+  url: process.env.NEXT_PUBLIC_URL || 'https://yeasin2002.vercel.app',
   ogImage: '/meta/opengraph-image.png',
   author: {
     name: aboutFallback.name,
     twitter: '@yeasin2002_dev',
     github: 'yeasin2002',
-    linkedin: 'yeasin2002',
+    linkedin: 'yeasin2002-dev',
     email: 'yeasin2002.pro@gmail.com',
   },
   keywords: [

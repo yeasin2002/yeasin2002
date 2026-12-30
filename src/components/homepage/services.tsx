@@ -23,7 +23,7 @@ export function Services() {
           </p>
         </div>
 
-        {/* 8-Row Capabilities List */}
+        {/* Capabilities List */}
         <div className="border-t border-foreground/20">
           {CAPABILITIES.map((item) => (
             <div

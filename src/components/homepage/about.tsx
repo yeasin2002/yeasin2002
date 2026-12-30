@@ -53,6 +53,12 @@ export function About() {
                 </strong>{' '}
                 {ABOUT_DATA.focusAreas}
               </p>
+              <p>
+                <strong className="text-foreground font-semibold">
+                  Education:
+                </strong>{' '}
+                {ABOUT_DATA.education}
+              </p>
             </div>
 
             {/* Mini Stats Row */}

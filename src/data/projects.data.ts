@@ -40,7 +40,7 @@ export const PROJECTS: Project[] = [
     role: '2024 • Full-stack developer',
     subtitle: 'Vacation rental & property management for USA client',
     description:
-      'Dynamic user search, real-time filters, and detailed property pages built with modular components, clean scalable architecture, and collaborative backend API integration.',
+      'Dynamic user search, filters, and detailed property pages built with modular components, clean scalable architecture, and collaborative backend API integration.',
     image: portavacation,
     link: 'https://www.portavacation.co/',
     stack: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Node.js', 'MongoDB'],
@@ -51,7 +51,7 @@ export const PROJECTS: Project[] = [
     role: '2025 • Front-end developer',
     subtitle: 'AI-based job marketplace for German client',
     description:
-      'Mobile-first responsive AI job marketplace with strict Biome.js linting, 50+ production bugs resolved, modular TypeScript architecture, and Docker containerization for CI/CD-enabled hosting.',
+      'Mobile-first responsive AI job marketplace with strict Biome.js linting, 50+ issues fixed, modular TypeScript architecture, and Docker containerization for future CI/CD-enabled hosting.',
     image: wiiz,
     link: 'https://wiiz.ai/',
     stack: [

@@ -17,6 +17,8 @@ export const ABOUT_DATA = {
     'Web Applications, API Integration, Technical Troubleshooting & Full-Stack Web/Mobile Development.',
   focusAreas:
     'TypeScript, Next.js App Router, React Native Expo, Node/Express, PostgreSQL, MongoDB, and agent-based AI workflows.',
+  education:
+    'B.B.A. (Honors), Govt. Bangla College, Dhaka (October 2024 – Present)',
   miniStats: [
     {
       value: '~3',
